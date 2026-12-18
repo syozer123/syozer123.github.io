@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15345b"/><stop offset="1" stop-color="#2877a8"/></linearGradient></defs>
+<rect width="600" height="600" rx="48" fill="url(#g)"/>
+<circle cx="300" cy="220" r="105" fill="#dbeafe" opacity=".95"/>
+<path d="M105 560c18-132 90-204 195-204s177 72 195 204" fill="#dbeafe" opacity=".95"/>
+<text x="300" y="585" text-anchor="middle" font-family="Arial" font-size="20" fill="#fff">Photo placeholder</text></svg>
