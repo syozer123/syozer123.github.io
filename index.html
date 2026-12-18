@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional IT portfolio and resume website for Selami Ozer, Campus IT Specialist in Dallas, Texas.">
+<title>Selami Ozer - Web Design and Technologies</title>
+<!-- Web Design and Technologies
+Features of this website:
+A. Five pages (Home, About, Experience, Skills & Projects, Contact) with the same header, navigation menu, and footer
+B. Text formatting: headings, paragraphs, bold text, bulleted lists, and cards
+C. Images: profile placeholder (Home) and IT workspace illustration (Skills & Projects), both with alt text
+D. Table: technical skills table on the Skills & Projects page
+E. Form: contact form on the Contact page with HTML and JavaScript validation
+F. JavaScript: script.js handles form validation and loads GitHub data
+G. API: GitHub REST API shows public profile and recent repositories for syozer123
+H. External CSS file (styles.css) with a responsive layout for phones and tablets
+--><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body><header><div class="brand">Selami Ozer</div><nav aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="skills.html">Skills & Projects</a><a href="contact.html">Contact</a>
+</nav></header><main>
+<section class="hero"><div><p class="eyebrow">Campus IT Specialist · Dallas, TX</p><h1>Selami Ozer</h1>
+<p class="lead">IT support professional with 6+ years of experience helping staff and students in K–12 environments.</p>
+<p>I work with Windows and ChromeOS devices, Microsoft cloud tools, endpoint management, and day-to-day IT support. My next career goal is to grow into a System Administrator role and later move into cybersecurity.</p>
+<a class="button" href="experience.html">View my experience</a><a class="button secondary" href="contact.html">Contact me</a></div>
+<img class="portrait" src="assets/profile-placeholder.svg" alt="Placeholder image for Selami Ozer's professional photo"></section>
+<section><h2>What I work with</h2><div class="grid">
+<article class="card"><h3>IT Support</h3><p>Tier 1 and Tier 2 support, Windows, ChromeOS, hardware, software, and printers.</p></article>
+<article class="card"><h3>Endpoint & Identity</h3><p>Active Directory, Entra ID, Intune, Autopilot, and MFA.</p></article>
+<article class="card"><h3>Networking</h3><p>TCP/IP, DNS, DHCP, VPN, VLANs, switches, and wireless access points.</p></article></div></section>
+<section class="callout"><strong>Professional goal:</strong> Continue building systems administration skills and use that experience as a foundation for a future cybersecurity career.</section>
+</main><footer>© 2026 Selami Ozer · Dallas, TX · <a href="https://www.linkedin.com/in/selami-ozer-7b8738256/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/syozer123" target="_blank" rel="noopener">GitHub</a></footer><script>
+document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===location.pathname.split('/').pop())a.setAttribute('aria-current','page')});
+</script></body></html>

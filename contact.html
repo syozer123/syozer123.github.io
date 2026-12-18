@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional IT portfolio and resume website for Selami Ozer, Campus IT Specialist in Dallas, Texas.">
+<title>Contact Selami Ozer</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body><header><div class="brand">Selami Ozer</div><nav aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="skills.html">Skills & Projects</a><a href="contact.html">Contact</a>
+</nav></header><main>
+<p class="eyebrow">Get in touch</p><h1>Contact</h1>
+<p class="lead">Thank you for visiting my portfolio. You can reach me using the information below or send a message through the form.</p>
+<div class="grid"><article class="card"><h3>Email</h3><p><a href="mailto:s.yusufozer@gmail.com">s.yusufozer@gmail.com</a></p></article><article class="card"><h3>Phone</h3><p><a href="tel:+14696846459">(469) 684-6459</a></p></article><article class="card"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/selami-ozer-7b8738256/" target="_blank" rel="noopener">View LinkedIn profile</a></p></article></div>
+<h2>Send a message</h2><form id="contact-form">
+<label for="name">Name</label><input id="name" name="name" required maxlength="80" autocomplete="name">
+<label for="email">Email</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email">
+<label for="message">Message</label><textarea id="message" name="message" required minlength="10" maxlength="2000"></textarea>
+<button class="button" type="submit">Prepare email</button><p id="form-status" class="status" aria-live="polite"></p>
+</form><p class="muted">The form checks required fields and email format in the browser, then opens your email application with the message prepared. It does not store or send messages to a server.</p>
+</main><footer>© 2026 Selami Ozer · Dallas, TX · <a href="https://www.linkedin.com/in/selami-ozer-7b8738256/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/syozer123" target="_blank" rel="noopener">GitHub</a></footer><script>
+document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===location.pathname.split('/').pop())a.setAttribute('aria-current','page')});
+</script></body></html>
